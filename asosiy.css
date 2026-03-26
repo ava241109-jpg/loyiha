@@ -1,0 +1,45 @@
+:root {
+    --neon-blue: #00f2fe;
+    --neon-pink: #ff003c;
+    --bg-dark: #050505;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: #0a0a0f;
+    font-family: 'Orbitron', sans-serif;
+    color: white;
+    margin: 0;
+}
+
+.btn {
+    margin-top: 10px;
+    padding: 15px;
+    background: transparent;
+    border: 2px solid;
+    border-image: linear-gradient(135deg, var(--neon-blue), var(--neon-pink)) 1;
+
+    color: white;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    letter-spacing: 2px;
+    transition: 0.4s ease;
+    outline: none;
+}
+
+.btn:hover {
+    background: linear-gradient(135deg, var(--neon-blue), var(--neon-pink));
+    color: black;
+    box-shadow: 0 0 20px rgba(0, 242, 254, 0.4),
+        0 0 40px rgba(255, 0, 60, 0.2);
+    letter-spacing: 4px;
+}
+
+.btn-con {
+    padding: 20px 20px;
+}
